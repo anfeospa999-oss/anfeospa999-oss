@@ -4,6 +4,10 @@
 
 <br />
 
+<a href="https://github.com/anfeospa999-oss">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=680&height=32&lines=Backend+%26+Full+Stack+Developer+%C2%B7+ADSO+SENA;APIs+REST+%C2%B7+Bases+de+Datos+Relacionales;IA+Aplicada+con+Gemini+AI+%C2%B7+Self-Hosting" alt="Backend & Full Stack Developer" />
+</a>
+
 Tecnólogo en Análisis y Desarrollo de Software (ADSO) — SENA.<br />
 Diseño y construyo arquitecturas backend, aplicaciones web/desktop, integración con IA y despliegues propios en Docker y Coolify.
 
@@ -73,6 +77,50 @@ Diseño y construyo arquitecturas backend, aplicaciones web/desktop, integració
 
 ---
 
+### Stack Tecnológico
+
+<table>
+  <tr>
+    <td width="28%"><strong>Backend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,java,go,flask&theme=dark" alt="Python, Java, Go, Flask" /><br />
+      <sub>APIs REST · Arquitectura MVC</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frontend &amp; Multiplataforma</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,js,ts,flutter,dart,vite,vitest&theme=dark" alt="React, JavaScript, TypeScript, Flutter, Dart, Vite, Vitest" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Bases de Datos</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase&theme=dark" alt="PostgreSQL, MySQL, Supabase" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Inteligencia Artificial</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Google_Gemini_AI-141720?style=for-the-badge&logo=googlegemini&logoColor=2DD4BF" alt="Google Gemini AI" /><br />
+      <sub>Visión artificial · Prompts multimodales</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>DevOps &amp; Herramientas</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,postman&theme=dark" alt="Docker, Nginx, Linux, Git, Postman" /><br />
+      <sub>Coolify · Self-Hosting</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>Explorando ahora:</strong> microservicios concurrentes en <code>Go</code> · fundamentos de redes y ciberseguridad defensiva.
+</p>
+
+---
+
 ### Arquitectura y Enfoque Técnico
 
 ```mermaid
@@ -89,12 +137,32 @@ flowchart LR
 
 ---
 
-### Stack Esencial
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,go,js,ts,react,flask,flutter,postgres,mysql,supabase,docker,nginx,linux&theme=dark&perline=7" alt="Stack tecnológico" />
-</div>
+### Estadísticas y Actividad en GitHub
 
 <p align="center">
-  <strong>Explorando ahora:</strong> microservicios concurrentes en <code>Go</code> · fundamentos de redes y ciberseguridad defensiva.
+  <img src="https://github-readme-stats.vercel.app/api?username=anfeospa999-oss&show_icons=true&hide_border=true&bg_color=090A0D&title_color=2DD4BF&icon_color=10B981&text_color=E2E8F0&locale=es" alt="Estadísticas de GitHub de Andrés Ospina" height="165" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anfeospa999-oss&layout=compact&hide_border=true&bg_color=090A0D&title_color=2DD4BF&text_color=E2E8F0&locale=es" alt="Lenguajes más utilizados por Andrés Ospina" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=anfeospa999-oss&hide_border=true&background=090A0D&ring=2DD4BF&fire=10B981&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" alt="Racha de contribuciones en GitHub de Andrés Ospina" height="165" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anfeospa999-oss/anfeospa999-oss/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anfeospa999-oss/anfeospa999-oss/output/github-contribution-grid-snake.svg" />
+    <img alt="Animación de contribuciones en GitHub" src="https://raw.githubusercontent.com/anfeospa999-oss/anfeospa999-oss/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+---
+
+### Contacto
+
+<p align="center">
+  <a href="https://github.com/anfeospa999-oss">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/andres-ospina-5a382b413">LinkedIn</a> ·
+  <a href="mailto:andres.felipe.ospina.pardo@gmail.com">andres.felipe.ospina.pardo@gmail.com</a>
 </p>

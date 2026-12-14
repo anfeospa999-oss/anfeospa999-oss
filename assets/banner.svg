@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Andrés Felipe Ospina Pardo — Software Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A0D" />
+      <stop offset="60%" stop-color="#0B0D12" />
+      <stop offset="100%" stop-color="#0E1117" />
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="80%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.10" />
+      <stop offset="55%" stop-color="#2DD4BF" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="lineFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.06" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.14" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#94A3B8" fill-opacity="0.10" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="1199" height="279" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Obsidian background -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#dotGrid)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#cyanGlow)" />
+
+    <!-- Subtle top telemetry accent line -->
+    <rect x="56" y="0" width="180" height="2" fill="#2DD4BF" fill-opacity="0.65" />
+
+    <!-- Right-side minimalist network topology illustration -->
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <!-- Structural guide rings -->
+      <circle cx="965" cy="140" r="102" fill="none" stroke="#2DD4BF" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 6" />
+      <circle cx="965" cy="140" r="62" fill="none" stroke="#2DD4BF" stroke-opacity="0.14" stroke-width="1" />
+
+      <!-- Topology edges -->
+      <path d="M 795 92 L 882 114 L 965 140 L 1054 88 L 1126 112" fill="none" stroke="url(#lineFade)" stroke-width="1.25" />
+      <path d="M 815 198 L 892 172 L 965 140 L 1048 188 L 1118 168" fill="none" stroke="url(#lineFade)" stroke-width="1.25" />
+      <path d="M 882 114 L 892 172" fill="none" stroke="#2DD4BF" stroke-opacity="0.20" stroke-width="1" />
+      <path d="M 1054 88 L 1048 188" fill="none" stroke="#2DD4BF" stroke-opacity="0.20" stroke-width="1" />
+      <path d="M 965 140 L 965 56" fill="none" stroke="#2DD4BF" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 4" />
+      <path d="M 965 140 L 965 224" fill="none" stroke="#2DD4BF" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 4" />
+      <path d="M 882 114 L 965 56 L 1054 88" fill="none" stroke="#2DD4BF" stroke-opacity="0.16" stroke-width="1" />
+      <path d="M 892 172 L 965 224 L 1048 188" fill="none" stroke="#2DD4BF" stroke-opacity="0.16" stroke-width="1" />
+
+      <!-- Peripheral nodes -->
+      <circle cx="795" cy="92" r="3" fill="#0E1117" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.65" />
+      <circle cx="815" cy="198" r="3" fill="#0E1117" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.65" />
+      <circle cx="965" cy="56" r="3.5" fill="#0E1117" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.80" />
+      <circle cx="965" cy="224" r="3.5" fill="#0E1117" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.80" />
+      <circle cx="1126" cy="112" r="3" fill="#0E1117" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.65" />
+      <circle cx="1118" cy="168" r="3" fill="#0E1117" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.65" />
+
+      <!-- Mid-tier nodes -->
+      <circle cx="882" cy="114" r="5" fill="#090A0D" stroke="#2DD4BF" stroke-width="1.75" />
+      <circle cx="892" cy="172" r="5" fill="#090A0D" stroke="#2DD4BF" stroke-width="1.75" />
+      <circle cx="1054" cy="88" r="5" fill="#090A0D" stroke="#2DD4BF" stroke-width="1.75" />
+      <circle cx="1048" cy="188" r="5" fill="#090A0D" stroke="#2DD4BF" stroke-width="1.75" />
+
+      <!-- Core hub node -->
+      <circle cx="965" cy="140" r="14" fill="#2DD4BF" fill-opacity="0.10" />
+      <circle cx="965" cy="140" r="7" fill="#090A0D" stroke="#2DD4BF" stroke-width="2" />
+      <circle cx="965" cy="140" r="2.5" fill="#2DD4BF" />
+    </g>
+
+    <!-- Minimal telemetry micro-labels -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#94A3B8" fill-opacity="0.45">
+      <text x="977" y="59">API_GW</text>
+      <text x="1064" y="84">DOCKER</text>
+      <text x="1058" y="198">PG_DB</text>
+      <text x="832" y="110">AUTH</text>
+      <text x="977" y="227">TLS_1.3</text>
+    </g>
+
+    <!-- Left Content Block -->
+    <!-- Eyebrow with live status dot -->
+    <circle cx="62" cy="64" r="6.5" fill="#2DD4BF" fill-opacity="0.18" />
+    <circle cx="62" cy="64" r="3" fill="#2DD4BF" />
+    <text x="77" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.2" fill="#2DD4BF">SOFTWARE DEVELOPER · ADSO SENA</text>
+
+    <!-- Main Name -->
+    <text x="56" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">Andrés Felipe Ospina Pardo</text>
+
+    <!-- Sober Subtitle -->
+    <text x="56" y="158" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="16.5" font-weight="400" fill="#94A3B8">Backend · Full Stack · IA Aplicada · Self-Hosting</text>
+
+    <!-- 4 Minimalist Pills -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#CBD5E1">
+      <rect x="56" y="194" width="104" height="30" rx="6" fill="#111622" stroke="rgba(45,212,191,0.28)" stroke-width="1" />
+      <text x="108" y="213" text-anchor="middle">APIs REST</text>
+
+      <rect x="170" y="194" width="110" height="30" rx="6" fill="#111622" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+      <text x="225" y="213" text-anchor="middle">React &amp; Go</text>
+
+      <rect x="290" y="194" width="146" height="30" rx="6" fill="#111622" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+      <text x="363" y="213" text-anchor="middle">Docker &amp; Coolify</text>
+
+      <rect x="446" y="194" width="134" height="30" rx="6" fill="#111622" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+      <text x="513" y="213" text-anchor="middle">Ciberseguridad</text>
+    </g>
+  </g>
+
+  <!-- Inner hairline border -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="14" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+</svg>
